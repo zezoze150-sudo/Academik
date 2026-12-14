@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="taq_a" targetNamespace="http://tempuri.org/taq_a.xsd" xmlns:mstns="http://tempuri.org/taq_a.xsd" xmlns="http://tempuri.org/taq_a.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="AcademikConnectionString1" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="AcademikConnectionString1 (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.Academik.Properties.Settings.GlobalReference.Default.AcademikConnectionString1" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="taq_acdTableAdapter" GeneratorDataComponentClassName="taq_acdTableAdapter" Name="taq_acd" UserDataComponentName="taq_acdTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="AcademikConnectionString1 (Settings)" DbObjectName="dbo.taq_acd" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT name_stud, no_acadimek, sex, nati, place_birth, datebirth, date_record, Sec_Name, sum_deg, degree_hoar, date1, name_sub_ar, no_clock_applied, deg_epoch_repeat, rating, rating1, no_class, no_stud FROM dbo.taq_acd</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="name_stud" DataSetColumn="name_stud" />
+              <Mapping SourceColumn="no_acadimek" DataSetColumn="no_acadimek" />
+              <Mapping SourceColumn="sex" DataSetColumn="sex" />
+              <Mapping SourceColumn="nati" DataSetColumn="nati" />
+              <Mapping SourceColumn="place_birth" DataSetColumn="place_birth" />
+              <Mapping SourceColumn="datebirth" DataSetColumn="datebirth" />
+              <Mapping SourceColumn="date_record" DataSetColumn="date_record" />
+              <Mapping SourceColumn="Sec_Name" DataSetColumn="Sec_Name" />
+              <Mapping SourceColumn="sum_deg" DataSetColumn="sum_deg" />
+              <Mapping SourceColumn="degree_hoar" DataSetColumn="degree_hoar" />
+              <Mapping SourceColumn="date1" DataSetColumn="date1" />
+              <Mapping SourceColumn="name_sub_ar" DataSetColumn="name_sub_ar" />
+              <Mapping SourceColumn="no_clock_applied" DataSetColumn="no_clock_applied" />
+              <Mapping SourceColumn="deg_epoch_repeat" DataSetColumn="deg_epoch_repeat" />
+              <Mapping SourceColumn="rating" DataSetColumn="rating" />
+              <Mapping SourceColumn="rating1" DataSetColumn="rating1" />
+              <Mapping SourceColumn="no_class" DataSetColumn="no_class" />
+              <Mapping SourceColumn="no_stud" DataSetColumn="no_stud" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="taq_a" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="taq_a" msprop:Generator_DataSetName="taq_a" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="taq_acd" msprop:Generator_UserTableName="taq_acd" msprop:Generator_RowDeletedName="taq_acdRowDeleted" msprop:Generator_TableClassName="taq_acdDataTable" msprop:Generator_RowChangedName="taq_acdRowChanged" msprop:Generator_RowClassName="taq_acdRow" msprop:Generator_RowChangingName="taq_acdRowChanging" msprop:Generator_RowEvArgName="taq_acdRowChangeEvent" msprop:Generator_RowEvHandlerName="taq_acdRowChangeEventHandler" msprop:Generator_TablePropName="taq_acd" msprop:Generator_TableVarName="tabletaq_acd" msprop:Generator_RowDeletingName="taq_acdRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="name_stud" msprop:Generator_UserColumnName="name_stud" msprop:Generator_ColumnPropNameInRow="name_stud" msprop:Generator_ColumnVarNameInTable="columnname_stud" msprop:Generator_ColumnPropNameInTable="name_studColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="no_acadimek" msprop:Generator_UserColumnName="no_acadimek" msprop:Generator_ColumnPropNameInRow="no_acadimek" msprop:Generator_ColumnVarNameInTable="columnno_acadimek" msprop:Generator_ColumnPropNameInTable="no_acadimekColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sex" msprop:Generator_UserColumnName="sex" msprop:Generator_ColumnPropNameInRow="sex" msprop:Generator_ColumnVarNameInTable="columnsex" msprop:Generator_ColumnPropNameInTable="sexColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="nati" msprop:Generator_UserColumnName="nati" msprop:Generator_ColumnPropNameInRow="nati" msprop:Generator_ColumnVarNameInTable="columnnati" msprop:Generator_ColumnPropNameInTable="natiColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="place_birth" msprop:Generator_UserColumnName="place_birth" msprop:Generator_ColumnPropNameInRow="place_birth" msprop:Generator_ColumnVarNameInTable="columnplace_birth" msprop:Generator_ColumnPropNameInTable="place_birthColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="datebirth" msprop:Generator_UserColumnName="datebirth" msprop:Generator_ColumnPropNameInRow="datebirth" msprop:Generator_ColumnVarNameInTable="columndatebirth" msprop:Generator_ColumnPropNameInTable="datebirthColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="date_record" msprop:Generator_UserColumnName="date_record" msprop:Generator_ColumnPropNameInRow="date_record" msprop:Generator_ColumnVarNameInTable="columndate_record" msprop:Generator_ColumnPropNameInTable="date_recordColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Sec_Name" msprop:Generator_UserColumnName="Sec_Name" msprop:Generator_ColumnPropNameInRow="Sec_Name" msprop:Generator_ColumnVarNameInTable="columnSec_Name" msprop:Generator_ColumnPropNameInTable="Sec_NameColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sum_deg" msprop:Generator_UserColumnName="sum_deg" msprop:Generator_ColumnPropNameInRow="sum_deg" msprop:Generator_ColumnVarNameInTable="columnsum_deg" msprop:Generator_ColumnPropNameInTable="sum_degColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="degree_hoar" msprop:Generator_UserColumnName="degree_hoar" msprop:Generator_ColumnPropNameInRow="degree_hoar" msprop:Generator_ColumnVarNameInTable="columndegree_hoar" msprop:Generator_ColumnPropNameInTable="degree_hoarColumn" type="xs:double" minOccurs="0" />
+              <xs:element name="date1" msprop:Generator_UserColumnName="date1" msprop:Generator_ColumnPropNameInRow="date1" msprop:Generator_ColumnVarNameInTable="columndate1" msprop:Generator_ColumnPropNameInTable="date1Column" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="name_sub_ar" msprop:Generator_UserColumnName="name_sub_ar" msprop:Generator_ColumnPropNameInRow="name_sub_ar" msprop:Generator_ColumnVarNameInTable="columnname_sub_ar" msprop:Generator_ColumnPropNameInTable="name_sub_arColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="no_clock_applied" msprop:Generator_UserColumnName="no_clock_applied" msprop:Generator_ColumnPropNameInRow="no_clock_applied" msprop:Generator_ColumnVarNameInTable="columnno_clock_applied" msprop:Generator_ColumnPropNameInTable="no_clock_appliedColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_epoch_repeat" msprop:Generator_UserColumnName="deg_epoch_repeat" msprop:Generator_ColumnPropNameInRow="deg_epoch_repeat" msprop:Generator_ColumnVarNameInTable="columndeg_epoch_repeat" msprop:Generator_ColumnPropNameInTable="deg_epoch_repeatColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="rating" msprop:Generator_UserColumnName="rating" msprop:Generator_ColumnPropNameInRow="rating" msprop:Generator_ColumnVarNameInTable="columnrating" msprop:Generator_ColumnPropNameInTable="ratingColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="rating1" msprop:Generator_UserColumnName="rating1" msprop:Generator_ColumnPropNameInRow="rating1" msprop:Generator_ColumnVarNameInTable="columnrating1" msprop:Generator_ColumnPropNameInTable="rating1Column" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="no_class" msprop:Generator_UserColumnName="no_class" msprop:Generator_ColumnPropNameInRow="no_class" msprop:Generator_ColumnVarNameInTable="columnno_class" msprop:Generator_ColumnPropNameInTable="no_classColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="no_stud" msprop:Generator_UserColumnName="no_stud" msprop:Generator_ColumnPropNameInRow="no_stud" msprop:Generator_ColumnVarNameInTable="columnno_stud" msprop:Generator_ColumnPropNameInTable="no_studColumn" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

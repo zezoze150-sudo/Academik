@@ -1,0 +1,1152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9CAC9CAF-E5BA-4777-9C5D-DC11C6625BDE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Academik</RootNamespace>
+    <AssemblyName>Academik</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Binarymission.BinaryOffice2007ColorPicker, Version=2.1.258.0, Culture=neutral, PublicKeyToken=5cb4c20959280c09, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\WinForms TreeListView\Binarymission.BinaryOffice2007ColorPicker.DLL</HintPath>
+    </Reference>
+    <Reference Include="Binarymission.BinaryTreeListView, Version=4.0.0.0, Culture=neutral, PublicKeyToken=16a4b95a2eef5d34, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\WinForms TreeListView\Binarymission.BinaryTreeListView.dll</HintPath>
+    </Reference>
+    <Reference Include="ComboBoxTree, Version=1.0.0.1, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Downloads\Compressed\ComboBoxTree\TestApp\bin\Debug\ComboBoxTree.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonTools, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\مجلد جديد\C\Users\AL_NBHANI_1\Downloads\Compressed\TreeTestApp\TreeTestApp\bin\Release\CommonTools.dll</HintPath>
+    </Reference>
+    <Reference Include="CRVsPackageLib, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="IrisSkin2, Version=2006.3.22.45, Culture=neutral, PublicKeyToken=0ed4c5f2bbf81ac0, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Properties\IrisSkin2.dll</HintPath>
+    </Reference>
+    <Reference Include="JacksonSoft.CustomTabControl, Version=1.0.1.7, Culture=neutral, PublicKeyToken=53c237210c7e462d, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\JacksonSoft.CustomTabControl.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="mirroredcontrols, Version=1.0.0.1, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Downloads\Compressed\Test_mirroring\Test\bin\Debug\mirroredcontrols.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TabPages, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Properties\TabPages.dll</HintPath>
+    </Reference>
+    <Reference Include="TabStrip, Version=2.0.2523.29272, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Properties\TabStrip.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AcademikDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AcademikDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="AcademikDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AcademikDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="AcademikDataSet2.cs" />
+    <Compile Include="AcademikDataSet2.designer.cs">
+      <DependentUpon>AcademikDataSet2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="card.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="card.designer.cs">
+      <DependentUpon>card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="colge.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="colge.designer.cs">
+      <DependentUpon>colge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="connection.cs" />
+    <Compile Include="control_dept.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control_dept.designer.cs">
+      <DependentUpon>control_dept.cs</DependentUpon>
+    </Compile>
+    <Compile Include="control_particularism.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control_particularism.designer.cs">
+      <DependentUpon>control_particularism.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Control_users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Control_users.designer.cs">
+      <DependentUpon>Control_users.cs</DependentUpon>
+    </Compile>
+    <Compile Include="crestal_degreee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="crestal_degreee.Designer.cs">
+      <DependentUpon>crestal_degreee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="crestal_sab_degree.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="crestal_sab_degree.Designer.cs">
+      <DependentUpon>crestal_sab_degree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="crestal_sab_degree11.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crestal_sab_degree1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cryscd.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cryscd.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cryssssssssssss.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cryssssssssssss.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Crysta.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Crysta.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalDecisions\CrystalReports.cs" />
+    <Compile Include="CrystalReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport2_tq.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport2_tq.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport3.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport_degree_st.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_degree_st.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport_studs1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport_studs111.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_studs11.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport_t.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_t.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Crystal_acd.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Crystal_acd.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Data.cs">
+      <DependentUpon>Data.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Data.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Data.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet4.cs">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet_degree1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet_degree1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="degree.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="degree.Designer.cs">
+      <DependentUpon>degree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="degree_sub.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="degree_sub.Designer.cs">
+      <DependentUpon>degree_sub.cs</DependentUpon>
+    </Compile>
+    <Compile Include="edite_imeg_stud.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="edite_imeg_stud.designer.cs">
+      <DependentUpon>edite_imeg_stud.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form0.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form0.designer.cs">
+      <DependentUpon>Form0.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_stud.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_stud.Designer.cs">
+      <DependentUpon>Form_stud.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frast1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frast1.designer.cs">
+      <DependentUpon>frast1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="logen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="logen.Designer.cs">
+      <DependentUpon>logen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="nudge.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="nudge.designer.cs">
+      <DependentUpon>nudge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="nudge2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="nudge2.designer.cs">
+      <DependentUpon>nudge2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="nudge3.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="nudge3.designer.cs">
+      <DependentUpon>nudge3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="nudge4.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="nudge4.designer.cs">
+      <DependentUpon>nudge4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="print_estmarh.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="print_estmarh.designer.cs">
+      <DependentUpon>print_estmarh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="card.resx">
+      <DependentUpon>card.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="colge.resx">
+      <DependentUpon>colge.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control_dept.resx">
+      <DependentUpon>control_dept.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control_particularism.resx">
+      <DependentUpon>control_particularism.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Control_users.resx">
+      <DependentUpon>Control_users.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="crestal_degreee.resx">
+      <DependentUpon>crestal_degreee.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="crestal_sab_degree.resx">
+      <DependentUpon>crestal_sab_degree.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="crestal_sab_degree1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crestal_sab_degree11.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cryscd.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cryscd.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cryssssssssssss.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cryssssssssssss.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Crysta.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Crysta.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport2_tq.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport2_tq.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport_degree_st.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_degree_st.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport_studs11.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_studs111.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport_t.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_t.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Crystal_acd.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Crystal_acd.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="degree.resx">
+      <DependentUpon>degree.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="degree_sub.resx">
+      <DependentUpon>degree_sub.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="edite_imeg_stud.resx">
+      <DependentUpon>edite_imeg_stud.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form0.resx">
+      <DependentUpon>Form0.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_stud.resx">
+      <DependentUpon>Form_stud.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frast1.resx">
+      <DependentUpon>frast1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="logen.resx">
+      <DependentUpon>logen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nudge.resx">
+      <DependentUpon>nudge.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nudge2.resx">
+      <DependentUpon>nudge2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nudge3.resx">
+      <DependentUpon>nudge3.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nudge4.resx">
+      <DependentUpon>nudge4.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="print_estmarh.resx">
+      <DependentUpon>print_estmarh.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stud_card.resx">
+      <DependentUpon>stud_card.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stud_ttt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>stud_ttt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stud_ttt_s.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>stud_ttt_s.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="subject1.resx">
+      <DependentUpon>subject1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="subject3.resx">
+      <DependentUpon>subject3.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="subject_.resx">
+      <DependentUpon>subject_.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="The BOOT.resx">
+      <DependentUpon>The BOOT.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="usee.resx">
+      <DependentUpon>usee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl2.resx">
+      <DependentUpon>UserControl2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="degree_agen.resx">
+      <DependentUpon>degree_agen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl4_m_student.resx">
+      <DependentUpon>UserControl4_m_student.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="usercontrole_no_acadimk.resx">
+      <DependentUpon>usercontrole_no_acadimk.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_copy_Database.resx">
+      <DependentUpon>UserControl_copy_Database.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_degree1.resx">
+      <DependentUpon>UserControl_degree1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_nudge_class.resx">
+      <DependentUpon>UserControl_nudge_class.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_show_data_new_student.resx">
+      <DependentUpon>UserControl_show_data_new_student.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_show_data_student.resx">
+      <DependentUpon>UserControl_show_data_student.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl4_student.resx">
+      <DependentUpon>UserControl4_student.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl5.resx">
+      <DependentUpon>UserControl5.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="refresh.cs" />
+    <Compile Include="stud_card.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="stud_card.designer.cs">
+      <DependentUpon>stud_card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="stud_ttt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>stud_ttt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="stud_ttt_s.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>stud_ttt_s.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="subject1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="subject1.designer.cs">
+      <DependentUpon>subject1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="subject3.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="subject3.designer.cs">
+      <DependentUpon>subject3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="subject_.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="subject_.designer.cs">
+      <DependentUpon>subject_.cs</DependentUpon>
+    </Compile>
+    <Compile Include="taq_a.cs">
+      <DependentUpon>taq_a.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="taq_a.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>taq_a.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="The BOOT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="The BOOT.designer.cs">
+      <DependentUpon>The BOOT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="usee.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="usee.designer.cs">
+      <DependentUpon>usee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl2.Designer.cs">
+      <DependentUpon>UserControl2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="degree_agen.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="degree_agen.Designer.cs">
+      <DependentUpon>degree_agen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl4_m_student.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl4_m_student.designer.cs">
+      <DependentUpon>UserControl4_m_student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="usercontrole_no_acadimk.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="usercontrole_no_acadimk.designer.cs">
+      <DependentUpon>usercontrole_no_acadimk.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_copy_Database.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_copy_Database.designer.cs">
+      <DependentUpon>UserControl_copy_Database.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_degree1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_degree1.Designer.cs">
+      <DependentUpon>UserControl_degree1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_nudge_class.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_nudge_class.designer.cs">
+      <DependentUpon>UserControl_nudge_class.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_show_data_new_student.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_show_data_new_student.designer.cs">
+      <DependentUpon>UserControl_show_data_new_student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_show_data_student.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_show_data_student.designer.cs">
+      <DependentUpon>UserControl_show_data_student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl4_student.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl4_student.Designer.cs">
+      <DependentUpon>UserControl4_student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl5.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl5.Designer.cs">
+      <DependentUpon>UserControl5.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PlasticMessenger.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bloc Notes SZ.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cadenas 3D.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MSN MESSENGER 19.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Office 3D 11.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Download_fluo.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ark.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cal.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kate.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lphoto.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blue hills.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sunset.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\demo.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ico_audiodev0002.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AcademikDataSet.xsc">
+      <DependentUpon>AcademikDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="AcademikDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AcademikDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AcademikDataSet.xss">
+      <DependentUpon>AcademikDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\ico_ieframe0039.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AcademikDataSet1.xsc">
+      <DependentUpon>AcademikDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="AcademikDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AcademikDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AcademikDataSet1.xss">
+      <DependentUpon>AcademikDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="bin\Debug\Academik.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Data.xsc">
+      <DependentUpon>Data.xsd</DependentUpon>
+    </None>
+    <None Include="Data.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Data.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Data.xss">
+      <DependentUpon>Data.xsd</DependentUpon>
+    </None>
+    <Content Include="bin\Debug\Academik_log.ldf">
+      <DependentUpon>Academik.mdf</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\2.gif" />
+    <Content Include="Resources\333.png" />
+    <Content Include="Resources\5444.png" />
+    <Content Include="Resources\مقدمه النظام.gif" />
+    <None Include="Resources\مقدمه النظام1.gif" />
+    <None Include="Resources\button_cancel.ico" />
+    <None Include="Resources\button_cancel3.ico" />
+    <None Include="Resources\Bloc-notes.ico" />
+    <None Include="Resources\PlasticFantastic Icon 39.ico" />
+    <None Include="Resources\mobsync.png" />
+    <None Include="Resources\PatientData.ico" />
+    <None Include="Resources\Contacts.ico" />
+    <None Include="Resources\Address-Book-red.ico" />
+    <None Include="Resources\PlasticFantastic Icon 41.ico" />
+    <None Include="Resources\Configuration Settings - Copy.ico" />
+    <None Include="Resources\Login Manager.ico" />
+    <None Include="Resources\Download.ico" />
+    <None Include="Resources\Address-book.ico" />
+    <None Include="Resources\cal1.ico" />
+    <None Include="Resources\dowload.png" />
+    <None Include="Resources\icontexto-webdev-add-032x032.png" />
+    <None Include="Resources\icontexto-webdev-config-032x032.png" />
+    <None Include="Resources\icontexto-webdev-add-016x016.png" />
+    <None Include="Resources\LaST %28Cobalt%29 RTF File.png" />
+    <None Include="Resources\man1.ico" />
+    <None Include="Resources\Add patient.png" />
+    <None Include="Resources\Junior Icon 98.ico" />
+    <None Include="Resources\Junior Icon 126.ico" />
+    <None Include="Resources\Pressing-Engagement.ico" />
+    <None Include="Resources\Junior Icon 85.ico" />
+    <None Include="Resources\Library-Folder-white.ico" />
+    <None Include="Resources\PlasticFantastic Icon 10.ico" />
+    <None Include="Resources\Junior Icon 141.ico" />
+    <None Include="Resources\Flash Live Icon 34.ico" />
+    <None Include="Resources\dowload.ico" />
+    <None Include="Resources\FavoriReseauSZ.ico" />
+    <None Include="Resources\ParameterReview.ico" />
+    <None Include="Resources\PatientFile.ico" />
+    <None Include="Resources\Documents 1.ico" />
+    <None Include="Resources\Configuration Settings.ico" />
+    <None Include="Resources\Acidrums4-Betelgeuse-Apps-accessories-calculator.ico" />
+    <None Include="Resources\All software is current.ico" />
+    <None Include="Resources\C&amp;M 15.ico" />
+    <None Include="Resources\jpg.ico" />
+    <None Include="Resources\Library.ico" />
+    <None Include="Resources\PlasticFantastic Icon 83.ico" />
+    <None Include="Resources\Display 51.ico" />
+    <None Include="Resources\Oxygen-Icons.org-Oxygen-Apps-accessories-text-editor.ico" />
+    <None Include="Resources\DossierDLSZ.ico" />
+    <None Include="Resources\Add.png" />
+    <None Include="Resources\C&amp;M 17.ico" />
+    <None Include="Resources\OutlookSZ.ico" />
+    <None Include="Resources\Contacts.png" />
+    <None Include="Resources\PatientData.png" />
+    <None Include="Resources\Display properties 2.png" />
+    <None Include="Resources\calendars.ico" />
+    <None Include="Resources\456.jpg" />
+    <None Include="Resources\converted.ico" />
+    <None Include="Resources\n4441.gif" />
+    <None Include="Resources\user.png" />
+    <None Include="Resources\windows_8_rtm_boot_screen_for_windows_7_by_vishal_gupta-d5c2ilx.gif" />
+    <None Include="Resources\win_boot_screen_4_3_by_medi_dadu-d5qapkc.gif" />
+    <None Include="Resources\SEARSH.png" />
+    <None Include="Resources\images %285%29.jpg" />
+    <None Include="Resources\search005.gif" />
+    <None Include="Resources\شعار المجموعة5.png" />
+    <None Include="Resources\mail_setting.png" />
+    <None Include="Resources\preloader-01.gif" />
+    <None Include="Resources\ImprimanteSZ.png" />
+    <None Include="Resources\252231_1002029915278_1941483569_n.jpg" />
+    <None Include="Resources\page9.png" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsc">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet2.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet2.xss">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsc">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet3.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet3.xss">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsc">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet4.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet4.xss">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet_degree1.xsc">
+      <DependentUpon>DataSet_degree1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet_degree1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet_degree1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet_degree1.xss">
+      <DependentUpon>DataSet_degree1.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\card.jpg" />
+    <None Include="Resources\FSD %283981%29.png" />
+    <None Include="Resources\FSD %282440%291.png" />
+    <None Include="Resources\FSD %282440%29.png" />
+    <None Include="Resources\icontexto-webdev-remove-016x0161.png" />
+    <None Include="Resources\icontexto-webdev-cancel-016x01611.png" />
+    <None Include="Resources\Community Help.ico" />
+    <None Include="Resources\kuser.ico" />
+    <None Include="Resources\24x24\Find.bmp" />
+    <None Include="Resources\24x24\User group.bmp" />
+    <None Include="Resources\24x24\Female.bmp" />
+    <None Include="Resources\24x24\Boss.bmp" />
+    <None Include="Resources\InfoPath4435.ico" />
+    <None Include="Resources\Aqua_Atom41.ico" />
+    <None Include="Resources\Cisco client 3D v2 .ico" />
+    <None Include="Resources\man.ico" />
+    <None Include="Resources\1281.ico" />
+    <None Include="Resources\config1.ico" />
+    <None Include="Resources\kservices.ico" />
+    <None Include="Resources\configure1.ico" />
+    <None Include="Resources\icontexto-webdev-reload-016x016.png" />
+    <None Include="Resources\icontexto-webdev-bullet-016x016.png" />
+    <None Include="Resources\save_off1.gif" />
+    <None Include="Resources\icontexto-webdev-ok-016x016.png" />
+    <None Include="Resources\Download.bmp" />
+    <None Include="taq_a.xsc">
+      <DependentUpon>taq_a.xsd</DependentUpon>
+    </None>
+    <None Include="taq_a.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>taq_a.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="taq_a.xss">
+      <DependentUpon>taq_a.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.9.2">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2005 Express Edition SP2 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="CRAXDDRT">
+      <Guid>{2B78E590-E7D0-49BF-8F16-CFD6324DB307}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CRAXDRT">
+      <Guid>{AF376990-6120-4E28-96DD-63FD2DC27B7A}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CRDESIGNERLib">
+      <Guid>{BD4B4E53-F7B8-11D0-964D-00A0C9273C2A}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>2</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalAnalysisCommLayerLib">
+      <Guid>{0D807720-8D91-44C5-BED7-4467A7E8E322}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsCommonObjectModelLib">
+      <Guid>{1F03CBC1-445C-451B-8902-0A62A293F12C}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsControllersLib">
+      <Guid>{34097DA3-3F6D-46B4-A0B0-066285F76A4B}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsCubeDefModelLib">
+      <Guid>{0D678DFF-8202-4C8D-BCD7-48493ACFB34B}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsDataDefModelLib">
+      <Guid>{5DF6407A-9E8D-4201-9E63-118E779CF4CA}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsReportDefModelLib">
+      <Guid>{CE26A768-5E00-4D82-972E-3CBED2914E88}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportWizard9">
+      <Guid>{9191B4BC-E1A0-45CF-9377-70A4E3631234}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="PAGEOBJECTMODELLib">
+      <Guid>{F2F7E7D3-9089-4769-86F5-3055DC827F77}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>2</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="REPORTRENDERERLib">
+      <Guid>{409E396F-9D5E-4A58-BCA3-2B3FEE10421B}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>2</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WEBREPORTINGLib">
+      <Guid>{1C5D421F-C4E0-4A5E-9977-966DC433FADB}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>2</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

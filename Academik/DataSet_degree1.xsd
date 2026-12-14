@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet_degree1" targetNamespace="http://tempuri.org/DataSet_degree1.xsd" xmlns:mstns="http://tempuri.org/DataSet_degree1.xsd" xmlns="http://tempuri.org/DataSet_degree1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="AcademikConnectionString1" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="AcademikConnectionString1 (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.Academik.Properties.Settings.GlobalReference.Default.AcademikConnectionString1" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="degree_veTableAdapter" GeneratorDataComponentClassName="degree_veTableAdapter" Name="degree_ve" UserDataComponentName="degree_veTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="AcademikConnectionString1 (Settings)" DbObjectName="dbo.degree_ve" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT name_stud, deg_doing_academic, deg_middle, deg_active, deg_final, deg_epoch_repeat, rating FROM dbo.degree_ve</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="name_stud" DataSetColumn="name_stud" />
+              <Mapping SourceColumn="deg_doing_academic" DataSetColumn="deg_doing_academic" />
+              <Mapping SourceColumn="deg_middle" DataSetColumn="deg_middle" />
+              <Mapping SourceColumn="deg_active" DataSetColumn="deg_active" />
+              <Mapping SourceColumn="deg_final" DataSetColumn="deg_final" />
+              <Mapping SourceColumn="deg_epoch_repeat" DataSetColumn="deg_epoch_repeat" />
+              <Mapping SourceColumn="rating" DataSetColumn="rating" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet_degree1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="DataSet_degree1" msprop:Generator_UserDSName="DataSet_degree1" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="degree_ve" msprop:Generator_UserTableName="degree_ve" msprop:Generator_RowDeletedName="degree_veRowDeleted" msprop:Generator_TableClassName="degree_veDataTable" msprop:Generator_RowChangedName="degree_veRowChanged" msprop:Generator_RowClassName="degree_veRow" msprop:Generator_RowChangingName="degree_veRowChanging" msprop:Generator_RowEvArgName="degree_veRowChangeEvent" msprop:Generator_RowEvHandlerName="degree_veRowChangeEventHandler" msprop:Generator_TablePropName="degree_ve" msprop:Generator_TableVarName="tabledegree_ve" msprop:Generator_RowDeletingName="degree_veRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="name_stud" msprop:Generator_UserColumnName="name_stud" msprop:Generator_ColumnPropNameInRow="name_stud" msprop:Generator_ColumnVarNameInTable="columnname_stud" msprop:Generator_ColumnPropNameInTable="name_studColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_doing_academic" msprop:Generator_UserColumnName="deg_doing_academic" msprop:Generator_ColumnPropNameInRow="deg_doing_academic" msprop:Generator_ColumnVarNameInTable="columndeg_doing_academic" msprop:Generator_ColumnPropNameInTable="deg_doing_academicColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_middle" msprop:Generator_UserColumnName="deg_middle" msprop:Generator_ColumnPropNameInRow="deg_middle" msprop:Generator_ColumnVarNameInTable="columndeg_middle" msprop:Generator_ColumnPropNameInTable="deg_middleColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_active" msprop:Generator_UserColumnName="deg_active" msprop:Generator_ColumnPropNameInRow="deg_active" msprop:Generator_ColumnVarNameInTable="columndeg_active" msprop:Generator_ColumnPropNameInTable="deg_activeColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_final" msprop:Generator_UserColumnName="deg_final" msprop:Generator_ColumnPropNameInRow="deg_final" msprop:Generator_ColumnVarNameInTable="columndeg_final" msprop:Generator_ColumnPropNameInTable="deg_finalColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="deg_epoch_repeat" msprop:Generator_UserColumnName="deg_epoch_repeat" msprop:Generator_ColumnPropNameInRow="deg_epoch_repeat" msprop:Generator_ColumnVarNameInTable="columndeg_epoch_repeat" msprop:Generator_ColumnPropNameInTable="deg_epoch_repeatColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="rating" msprop:Generator_UserColumnName="rating" msprop:Generator_ColumnPropNameInRow="rating" msprop:Generator_ColumnVarNameInTable="columnrating" msprop:Generator_ColumnPropNameInTable="ratingColumn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
